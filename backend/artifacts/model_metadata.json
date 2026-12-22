@@ -1,0 +1,54 @@
+{
+  "trained_at": "2026-12-22T04:53:45.928552+00:00",
+  "model_type": "LightGBM Residual Regressor",
+  "model_artifact": "C:\\Users\\mitran\\Downloads\\GridSense-ai\\backend\\artifacts\\lgbm_residual_model.txt",
+  "best_iteration": 214,
+  "params": {
+    "objective": "regression",
+    "boosting_type": "gbdt",
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "max_bin": 63,
+    "feature_fraction": 0.85,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "min_child_samples": 100,
+    "lambda_l1": 0.1,
+    "lambda_l2": 1.0,
+    "n_jobs": 8,
+    "verbose": -1,
+    "random_state": 42,
+    "num_boost_round": 300,
+    "early_stopping_rounds": 30
+  },
+  "feature_schema": [
+    "meter_idx",
+    "hour",
+    "minute",
+    "slot_of_day",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "lag_7d",
+    "lag_1d",
+    "rolling_mean_4",
+    "trend_1d_7d"
+  ],
+  "training_rows_used": 500000,
+  "holdout_total_records": 200000,
+  "holdout_evaluated_records": 196029,
+  "excluded_missing_lag": 3971,
+  "comparison": {
+    "baseline_t_minus_7d": {
+      "wape": 0.2588032127528336,
+      "mae": 0.2434853985130459,
+      "peak_wape_18_22": 0.2220061723676591
+    },
+    "lgbm_residual": {
+      "wape": 0.23538132459572947,
+      "mae": 0.221449784228354,
+      "peak_wape_18_22": 0.20501551395137313
+    },
+    "wape_improvement_pct": 9.05
+  }
+}

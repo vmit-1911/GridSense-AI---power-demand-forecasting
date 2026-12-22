@@ -1,0 +1,42 @@
+{
+  "model_version": "v2-expanded-3m",
+  "trained_at": "2026-12-22T05:05:23.002920+00:00",
+  "model_type": "LightGBM Residual Regressor (Expanded 3M)",
+  "model_artifact": "C:\\Users\\mitran\\Downloads\\GridSense-ai\\backend\\artifacts\\lgbm_residual_v2_3m.txt",
+  "production_ready": false,
+  "best_iteration": 285,
+  "training_duration_sec": 518.14,
+  "peak_ram_mb": 1723.82,
+  "training_rows_used": 2727270,
+  "unique_feeders_in_train": 1196,
+  "holdout_total_records": 200000,
+  "holdout_evaluated_records": 196029,
+  "excluded_missing_lag": 3971,
+  "feature_schema": [
+    "meter_idx",
+    "hour",
+    "minute",
+    "slot_of_day",
+    "day_of_week",
+    "day_of_month",
+    "month",
+    "lag_7d",
+    "lag_1d",
+    "rolling_mean_4",
+    "trend_1d_7d"
+  ],
+  "comparison": {
+    "baseline_t_minus_7d": {
+      "wape": 0.24552694505120867,
+      "mae": 0.23099491472920178,
+      "peak_wape_18_22": 0.2590453688962484
+    },
+    "lgbm_residual": {
+      "wape": 0.2581422154853623,
+      "mae": 0.2428635237636007,
+      "peak_wape_18_22": 0.287254009097439
+    },
+    "absolute_wape_improvement_pct": -1.26,
+    "relative_wape_improvement_pct": -5.14
+  }
+}

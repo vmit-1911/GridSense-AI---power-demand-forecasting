@@ -1,0 +1,39 @@
+{
+  "run_at": "2026-12-22T05:18:38.721694+00:00",
+  "baseline_invariant": {
+    "wape": 0.23823521353233595,
+    "mae": 0.24654536758677237,
+    "peak_wape_18_22": 0.21344488350027255,
+    "evaluated": 146360,
+    "excluded": 3640
+  },
+  "experiments": {
+    "A_no_short_lags_direct": {
+      "wape": 0.20953903488914097,
+      "mae": 0.21684820482471953,
+      "peak_wape_18_22": 0.1947813105455543,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 33,
+      "duration_sec": 19.22
+    },
+    "B_lag7d_recursive": {
+      "wape": 0.2179190863022992,
+      "mae": 0.22552057036388326,
+      "peak_wape_18_22": 0.19761134982093576,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 33,
+      "duration_sec": 19.38
+    },
+    "C_long_lags_14d_28d": {
+      "wape": 0.2270510175927647,
+      "mae": 0.23497104295944427,
+      "peak_wape_18_22": 0.20410087868800347,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 39,
+      "duration_sec": 25.32
+    }
+  }
+}

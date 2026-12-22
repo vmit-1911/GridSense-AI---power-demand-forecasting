@@ -1,0 +1,40 @@
+{
+  "run_at": "2026-12-22T05:41:26.462705+00:00",
+  "august_holdout": {
+    "total_records": 150000,
+    "evaluated": 134119,
+    "excluded_missing_lag": 15881,
+    "baseline": {
+      "wape": 0.23739411604980287,
+      "mae": 0.24764269044654372,
+      "peak_wape_18_22": 0.21337387949932662
+    },
+    "direct_v3_1m": {
+      "wape": 0.22398175911369025,
+      "mae": 0.23365130678397864,
+      "peak_wape_18_22": 0.21141234411032706
+    }
+  },
+  "september_holdout": {
+    "total_records": 150000,
+    "evaluated": 128609,
+    "excluded_missing_lag": 21391,
+    "baseline": {
+      "wape": 0.2220568222909934,
+      "mae": 0.19366599538134965,
+      "peak_wape_18_22": 0.2045724489452947
+    },
+    "direct_v3_1m": {
+      "wape": 0.2448113362820005,
+      "mae": 0.2135112564096841,
+      "peak_wape_18_22": 0.23418148114954315
+    }
+  },
+  "october_readiness_full": {
+    "total_test_keys": 3771493,
+    "direct_7d_coverage": 634226,
+    "fallback_coverage": 2789381,
+    "missing_all_history": 347886,
+    "total_ready_pct": 90.78
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "run_at": "2026-12-22T06:21:00.788587+00:00",
+  "duration_sec": 1125.4,
+  "peak_ram_mb": 3983.1,
+  "training_rows_used": 862592,
+  "best_iteration": 144,
+  "september_validation": {
+    "total_records": 150000,
+    "evaluated": 128609,
+    "excluded_missing_lag": 21391,
+    "baseline": {
+      "wape": 0.2220568222909934,
+      "mae": 0.19366599538134965,
+      "peak_wape_18_22": 0.2045724489452947
+    },
+    "lgbm_direct_v4": {
+      "wape": 0.24275861737843502,
+      "mae": 0.21172098558802854,
+      "peak_wape_18_22": 0.23237749696415566
+    }
+  },
+  "selected_strategy": "previous_week_baseline_with_hierarchy_fallback",
+  "october_predictions": {
+    "total_predictions": 3771493,
+    "output_parquet": "C:\\Users\\mitran\\Downloads\\GridSense-ai\\backend\\artifacts\\october_2026_predictions.parquet",
+    "fallback_breakdown": {
+      "direct_t_minus_7d": 634226,
+      "recent_aug_sep_fallback": 2789381,
+      "earlier_feeder_slot_profile": 243028,
+      "substation_slot_profile": 99387,
+      "circle_slot_profile": 5471
+    }
+  }
+}

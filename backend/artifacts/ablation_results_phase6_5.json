@@ -1,0 +1,51 @@
+{
+  "run_at": "2026-12-22T05:14:21.399977+00:00",
+  "encoder_stats": {
+    "num_meters": 1477,
+    "num_circles": 5,
+    "num_divisions": 20,
+    "num_substations": 380
+  },
+  "baseline_invariant": {
+    "wape": 0.23823521353233595,
+    "mae": 0.24654536758677237,
+    "peak_wape_18_22": 0.21344488350027255,
+    "evaluated": 146360,
+    "excluded": 3640
+  },
+  "experiments": {
+    "A_deterministic_cat": {
+      "wape": 0.27150477369118137,
+      "mae": 0.28097544119845297,
+      "peak_wape_18_22": 0.23736677325028496,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 115,
+      "duration_sec": 32.04,
+      "missing_master_mappings": 0,
+      "production_ready": false
+    },
+    "B_independent_hist": {
+      "wape": 0.27150477369118137,
+      "mae": 0.28097544119845297,
+      "peak_wape_18_22": 0.23736677325028496,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 115,
+      "duration_sec": 32.65,
+      "missing_master_mappings": 0,
+      "production_ready": false
+    },
+    "D_hierarchy_feats": {
+      "wape": 0.2562206275164313,
+      "mae": 0.2651581512981409,
+      "peak_wape_18_22": 0.22874313024045365,
+      "evaluated": 146360,
+      "excluded": 3640,
+      "best_iteration": 136,
+      "duration_sec": 35.98,
+      "missing_master_mappings": 0,
+      "production_ready": false
+    }
+  }
+}

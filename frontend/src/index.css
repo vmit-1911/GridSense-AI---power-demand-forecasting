@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #0b0d10;
+  --color-bg-panel: #111418;
+  --color-bg-elevated: #161a20;
+  --color-border-subtle: #232830;
+  --color-border-strong: #323944;
+  --color-accent-lime: #c8e64a;
+  --color-accent-orange: #d97736;
+  --color-text-primary: #eef1f5;
+  --color-text-muted: #7f8896;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #0b0d10;
+    color: #eef1f5;
+  }
+
+  .font-mono-tech {
+    font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.grid-backdrop {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 24px 24px;
+}

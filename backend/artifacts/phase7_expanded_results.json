@@ -1,0 +1,64 @@
+{
+  "run_at": "2026-12-22T05:22:10.018839+00:00",
+  "baseline_holdout1": {
+    "wape": 0.23754014724161834,
+    "mae": 0.24781821569650447,
+    "peak_wape_18_22": 0.2133738794993266,
+    "evaluated": 134170,
+    "excluded": 15830
+  },
+  "baseline_holdout2": {
+    "wape": null,
+    "mae": null,
+    "peak_wape_18_22": null,
+    "evaluated": 0,
+    "excluded": 100000
+  },
+  "models": {
+    "direct_v3_500k": {
+      "training_rows_used": 426481,
+      "best_iteration": 147,
+      "duration_sec": 275.44,
+      "peak_ram_mb": 292.51,
+      "holdout1": {
+        "wape": 0.27864722244188883,
+        "mae": 0.2907039432121614,
+        "peak_wape_18_22": 0.2588378646165471,
+        "evaluated": 134170,
+        "excluded": 15830
+      },
+      "holdout2": {
+        "wape": null,
+        "mae": null,
+        "peak_wape_18_22": null,
+        "evaluated": 0,
+        "excluded": 100000
+      }
+    },
+    "direct_v3_1m": {
+      "training_rows_used": 853637,
+      "best_iteration": 294,
+      "duration_sec": 197.45,
+      "peak_ram_mb": 584.74,
+      "holdout1": {
+        "wape": 0.22394138468971023,
+        "mae": 0.23363105150372304,
+        "peak_wape_18_22": 0.21141234411032706,
+        "evaluated": 134170,
+        "excluded": 15830
+      },
+      "holdout2": {
+        "wape": null,
+        "mae": null,
+        "peak_wape_18_22": null,
+        "evaluated": 0,
+        "excluded": 100000
+      }
+    }
+  },
+  "october_readiness": {
+    "test_keys_checked": 50000,
+    "keys_with_pre_october_fallback": 29956,
+    "coverage_pct": 59.91
+  }
+}
