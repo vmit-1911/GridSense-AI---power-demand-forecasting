@@ -1,0 +1,14 @@
+# Never commit challenge data or anything derived from it (Terms 8.5, 8.9)
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.json
+*.pkl
+*.joblib
+outputs/
+data/
+statement_4/
+Datasets/
+__pycache__/
+.venv/

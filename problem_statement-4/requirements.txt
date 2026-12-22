@@ -1,0 +1,8 @@
+# Python 3.11+ (tested on 3.13), CPU only, no GPU needed
+# Tested with: pandas 3.1.2, streamlit 1.68.0, joblib 1.6.0, pyarrow 26.0.1, numpy 2.5.5, scikit-learn 1.10.0
+pandas>=3.0
+streamlit>=1.68
+joblib>=1.6
+pyarrow>=26,<27  # streamlit 1.68 requires pyarrow < 27
+numpy>=2.5
+scikit-learn>=1.10  # LogisticRegression(alpha=...) needs 1.10+
